@@ -1,11 +1,14 @@
 # AI Provider AWS Bedrock
 
-AWS Bedrock AI models provider for the Backdrop CMS AI module.
+Use foundation models hosted in Amazon Bedrock from Backdrop. Match a model to the job, such as drafting text, analyzing an image, or creating embeddings for semantic search.
 
 ## Installation
 
-- Install this module using the official [Backdrop CMS instructions](https://backdropcms.org/user-guide/modules).
-- **Composer Not Required**: Requests are signed and sent by the AWS Connect module (Signature Version 4 over curl). Until AWS Connect is enabled, the module falls back to the bundled AWS SDK under `vendor/`; that fallback is deprecated and will be removed in the next major release, which requires AWS Connect.
+- [AWS Connect](https://backdropcms.org/project/aws_connect) connects to AWS. Add and enable it; no configuration is needed. Until then the bundled AWS SDK for PHP is used, which is deprecated and will be removed in the next major release.
+
+Install and enable this module with AI, Key and AWS Connect. [Backdrop module installation guide](https://backdropcms.org/user-guide/modules)
+
+Store your service credentials using the Key module. Choose the provider in **Configuration → AI → Settings → Providers**. The module needs no Composer step. [Setup and troubleshooting](https://github.com/backdrop-contrib/ai_provider_aws_bedrock/wiki)
 
 ## Issues
 
